@@ -172,3 +172,4 @@ MIT License - see LICENSE file for details.
 <p align="center">
   <strong>🏦 ChronoFinance - Securing the Future of Financial Communication</strong>
 </p>
+https://github.com/tekteku/script-communication-cryptography/blob/b6e587cf2abc1ea16d8c4857c7da1b9b7889f757/ChronoFinance.png
