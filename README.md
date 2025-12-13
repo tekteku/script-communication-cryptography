@@ -173,3 +173,4 @@ MIT License - see LICENSE file for details.
   <strong>🏦 ChronoFinance - Securing the Future of Financial Communication</strong>
 </p>
 
+<img width="1318" height="629" alt="image" src="https://github.com/user-attachments/assets/807da83d-5980-45d8-a867-47d8450fcb85" />
